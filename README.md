@@ -46,7 +46,7 @@ Main metrics and analyses include:
 - Late delivery rate by state
 - Delay timing before and after seller handover
 
-![Operations and Logistics Dashboard](images/operations-logistics.png)
+![Operations and Logistics Dashboard](./images/operations-logistics.png)
 
 #### Key Insight
 
@@ -67,7 +67,7 @@ Main metrics and analyses include:
 - Seller activity status
 - GMV contribution of the top 50 sellers
 
-![Seller Performance Dashboard](images/seller-performance.png)
+![Seller Performance Dashboard](./images/seller-performance.png)
 
 #### Key Insight
 
@@ -92,7 +92,7 @@ Main metrics and analyses include:
 - Freight-to-price ratio by category
 - Freight-to-price ratio by state
 
-![GMV and Commercial Dashboard](images/gmv-commercial.png)
+![GMV and Commercial Dashboard](./images/gmv-commercial.png)
 
 #### Key Insight
 
@@ -119,7 +119,7 @@ Main metrics and analyses include:
 - Complaint reasons
 - Categories with the highest low-rating rates
 
-![Customer Experience Dashboard](images/customer-experience.png)
+![Customer Experience Dashboard](./images/customer-experience.png)
 
 #### Key Insight
 
